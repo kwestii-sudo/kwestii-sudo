@@ -24,16 +24,21 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 ## 🆕 Recent Project
 
-### AWS VPC Monitoring with Flow Logs
+### NIST CSF 2.0 Cybersecurity Risk Assessment
 
-[![AWS VPC Monitoring with Flow Logs — cloud security project thumbnail](https://raw.githubusercontent.com/kwestii-sudo/aws-vpc-flow-logs-monitoring/main/assets/aws-vpc-flow-logs-thumbnail.jpg)](https://github.com/kwestii-sudo/aws-vpc-flow-logs-monitoring)
+[![NIST CSF 2.0 GRC project cover](https://raw.githubusercontent.com/kwestii-sudo/nist-csf-risk-assessment/main/assets/project-cover.svg)](https://github.com/kwestii-sudo/nist-csf-risk-assessment)
 
-**[View the AWS VPC Flow Logs Monitoring project](https://github.com/kwestii-sudo/aws-vpc-flow-logs-monitoring)** — Two VPCs, private VPC peering, EC2 connectivity troubleshooting, IAM service permissions, VPC Flow Logs, and CloudWatch Logs Insights analysis of accepted and rejected network traffic.
+**[View the NIST CSF 2.0 Risk Assessment project](https://github.com/kwestii-sudo/nist-csf-risk-assessment)** — GRC simulation covering 12 assets, 14 risks, all 22 CSF categories, an executive summary and a POA&M with 36 milestones. The treatment plan projects a 48.9% reduction in the aggregate score of the 12 prioritized risks.
 
-*The image is a project illustration; the repository contains the actual lab configuration, logs, and screenshots.*
-
+*The cover is a project illustration; results are projected estimates from a fictional case study.*
 
 ## 🚀 Projects
+
+### 📋 Governance, Risk & Compliance
+
+| Project | What I built and demonstrated |
+| --- | --- |
+| [**NIST CSF 2.0 Cybersecurity Risk Assessment**](https://github.com/kwestii-sudo/nist-csf-risk-assessment) | Asset inventory, qualitative risk scoring, 22-category control gap analysis, executive reporting and POA&M with projected residual risk. |
 
 ### ☁️ Cloud Infrastructure & Security
 
@@ -58,7 +63,7 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 **Cloud platforms:** AWS (IAM, EC2, VPC, VPC peering, VPC Flow Logs, CloudWatch Logs Insights, security groups, NACLs, CloudShell/CLI) · Microsoft Azure (VNets, NSGs, VMs, RBAC, managed identity, Azure Policy, Activity Logs)
 
-**Cybersecurity:** Identity and access management · Least privilege · Network segmentation · Security alert triage · Phishing analysis · MITRE ATT&CK concepts · Security documentation
+**Cybersecurity:** Identity and access management · Least privilege · Network segmentation · Security alert triage · Phishing analysis · MITRE ATT&CK concepts · Security documentation · NIST CSF 2.0 · GRC risk assessment · Control gap analysis · POA&M
 
 **Development & automation:** Python · Streamlit · scikit-learn · JSON policies · Git/GitHub · Command-line tooling
 
