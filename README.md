@@ -24,13 +24,13 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 ## 🆕 Recent Project
 
-### NIST CSF 2.0 Cybersecurity Risk Assessment
+### AWS Threat Detection with GuardDuty
 
-[![NIST CSF 2.0 GRC project cover](https://raw.githubusercontent.com/kwestii-sudo/nist-csf-risk-assessment/main/assets/project-cover.svg)](https://github.com/kwestii-sudo/nist-csf-risk-assessment)
+[![AWS GuardDuty project cover](https://raw.githubusercontent.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty/main/assets/project-cover.svg)](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty)
 
-**[View the NIST CSF 2.0 Risk Assessment project](https://github.com/kwestii-sudo/nist-csf-risk-assessment)** — GRC simulation covering 12 assets, 14 risks, all 22 CSF categories, an executive summary and a POA&M with 36 milestones. The treatment plan projects a 48.9% reduction in the aggregate score of the 12 prioritized risks.
+**[View the AWS GuardDuty project](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty)** — Hands-on cloud threat detection lab investigating a simulated EC2 instance-role credential compromise, analyzing high-severity GuardDuty findings, and validating S3 Malware Protection with a harmless EICAR test file. Includes CloudFormation deployment troubleshooting and an event-driven incident response design.
 
-*The cover is a project illustration; results are projected estimates from a fictional case study.*
+*Guided, authorized lab. Both detection scenarios were verified; automated response execution was not independently verified.*
 
 ## 🚀 Projects
 
@@ -49,6 +49,8 @@ I enjoy turning security concepts into practical implementations: designing clou
 | [**AWS VPC Traffic Flow & Security Lab**](https://github.com/kwestii-sudo/AWS-VPC-Traffic-Flow-Security-Lab) | VPC networking with public subnet routing, an internet gateway, security groups, network ACLs, AWS CLI, and EC2 Global View. |
 | [**AWS VPC Monitoring with Flow Logs**](https://github.com/kwestii-sudo/aws-vpc-flow-logs-monitoring) | Built two VPCs and peered their private networks; configured a VPC Flow Log, IAM service role, CloudWatch logging, and Logs Insights queries to investigate network traffic and troubleshoot connectivity. |
 
+| [**AWS Threat Detection with GuardDuty**](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty) | Investigated a simulated instance-role credential compromise, analyzed GuardDuty findings, validated EICAR malware detection for S3, and explored event-driven incident response. |
+
 ### 🛡️ Security Tools, Automation & Applied ML
 
 | Project | What it does | Demo |
@@ -61,9 +63,9 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 ## 🧰 Technical Skills & Tools
 
-**Cloud platforms:** AWS (IAM, EC2, VPC, VPC peering, VPC Flow Logs, CloudWatch Logs Insights, security groups, NACLs, CloudShell/CLI) · Microsoft Azure (VNets, NSGs, VMs, RBAC, managed identity, Azure Policy, Activity Logs)
+**Cloud platforms:** AWS (IAM, EC2, VPC, VPC peering, VPC Flow Logs, CloudWatch Logs Insights, security groups, NACLs, CloudShell/CLI, GuardDuty, CloudFormation, S3, EventBridge, Step Functions) · Microsoft Azure (VNets, NSGs, VMs, RBAC, managed identity, Azure Policy, Activity Logs)
 
-**Cybersecurity:** Identity and access management · Least privilege · Network segmentation · Security alert triage · Phishing analysis · MITRE ATT&CK concepts · Security documentation · NIST CSF 2.0 · GRC risk assessment · Control gap analysis · POA&M
+**Cybersecurity:** Identity and access management · Least privilege · Network segmentation · Security alert triage · Cloud threat detection · Incident investigation · Malware detection validation · Phishing analysis · MITRE ATT&CK concepts · Security documentation · NIST CSF 2.0 · GRC risk assessment · Control gap analysis · POA&M
 
 **Development & automation:** Python · Streamlit · scikit-learn · JSON policies · Git/GitHub · Command-line tooling
 
