@@ -48,7 +48,6 @@ I enjoy turning security concepts into practical implementations: designing clou
 | [**AWS IAM Cloud Security Lab**](https://github.com/kwestii-sudo/AWS-IAM-Cloud-Security-Lab) | An IAM user/group and tag-based EC2 permission policy, with development-versus-production access tests and IAM Policy Simulator validation. |
 | [**AWS VPC Traffic Flow & Security Lab**](https://github.com/kwestii-sudo/AWS-VPC-Traffic-Flow-Security-Lab) | VPC networking with public subnet routing, an internet gateway, security groups, network ACLs, AWS CLI, and EC2 Global View. |
 | [**AWS VPC Monitoring with Flow Logs**](https://github.com/kwestii-sudo/aws-vpc-flow-logs-monitoring) | Built two VPCs and peered their private networks; configured a VPC Flow Log, IAM service role, CloudWatch logging, and Logs Insights queries to investigate network traffic and troubleshoot connectivity. |
-
 | [**AWS Threat Detection with GuardDuty**](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty) | Investigated a simulated instance-role credential compromise, analyzed GuardDuty findings, validated EICAR malware detection for S3, and explored event-driven incident response. |
 
 ### 🛡️ Security Tools, Automation & Applied ML
