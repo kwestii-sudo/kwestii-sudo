@@ -24,13 +24,13 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 ## 🆕 Recent Project
 
-### AWS Threat Detection with GuardDuty
+### AWS Security Monitoring & Automated Threat Detection with EventBridge
 
-[![AWS GuardDuty project cover](https://raw.githubusercontent.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty/main/assets/project-cover.svg)](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty)
+[![AWS EventBridge security monitoring project cover](https://raw.githubusercontent.com/kwestii-sudo/aws-security-monitoring-eventbridge/main/assets/project-cover.svg)](https://github.com/kwestii-sudo/aws-security-monitoring-eventbridge)
 
-**[View the AWS GuardDuty project](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty)** — Hands-on cloud threat detection lab investigating a simulated EC2 instance-role credential compromise, analyzing high-severity GuardDuty findings, and validating S3 Malware Protection with a harmless EICAR test file. Includes CloudFormation deployment troubleshooting and an event-driven incident response design.
+**[View the AWS EventBridge security monitoring project](https://github.com/kwestii-sudo/aws-security-monitoring-eventbridge)** — Built and tested a multi-region CloudTrail, EventBridge and SNS alert pipeline for security group changes and IAM access key creation. Configured cross-region forwarding and scoped IAM permissions, received three distinct email alerts, and verified removal of the test access key.
 
-*Guided, authorized lab. Both detection scenarios were verified; automated response execution was not independently verified.*
+*Guided, authorized lab with verified alert delivery and resource cleanup.*
 
 ## 🚀 Projects
 
@@ -49,6 +49,7 @@ I enjoy turning security concepts into practical implementations: designing clou
 | [**AWS VPC Traffic Flow & Security Lab**](https://github.com/kwestii-sudo/AWS-VPC-Traffic-Flow-Security-Lab) | VPC networking with public subnet routing, an internet gateway, security groups, network ACLs, AWS CLI, and EC2 Global View. |
 | [**AWS VPC Monitoring with Flow Logs**](https://github.com/kwestii-sudo/aws-vpc-flow-logs-monitoring) | Built two VPCs and peered their private networks; configured a VPC Flow Log, IAM service role, CloudWatch logging, and Logs Insights queries to investigate network traffic and troubleshoot connectivity. |
 | [**AWS Threat Detection with GuardDuty**](https://github.com/kwestii-sudo/AWS-Threat-Detection-with-GuardDuty) | Investigated a simulated instance-role credential compromise, analyzed GuardDuty findings, validated EICAR malware detection for S3, and explored event-driven incident response. |
+| [**AWS Security Monitoring with EventBridge**](https://github.com/kwestii-sudo/aws-security-monitoring-eventbridge) | Built a multi-region CloudTrail, EventBridge and SNS monitoring pipeline for security group changes and IAM access key creation; tested automated email alerts and least-privilege event forwarding. |
 
 ### 🛡️ Security Tools, Automation & Applied ML
 
@@ -62,7 +63,7 @@ I enjoy turning security concepts into practical implementations: designing clou
 
 ## 🧰 Technical Skills & Tools
 
-**Cloud platforms:** AWS (IAM, EC2, VPC, VPC peering, VPC Flow Logs, CloudWatch Logs Insights, security groups, NACLs, CloudShell/CLI, GuardDuty, CloudFormation, S3, EventBridge, Step Functions) · Microsoft Azure (VNets, NSGs, VMs, RBAC, managed identity, Azure Policy, Activity Logs)
+**Cloud platforms:** AWS (IAM, EC2, VPC, VPC peering, VPC Flow Logs, CloudWatch Logs Insights, security groups, NACLs, CloudShell/CLI, GuardDuty, CloudFormation, S3, CloudTrail, EventBridge, SNS, Step Functions) · Microsoft Azure (VNets, NSGs, VMs, RBAC, managed identity, Azure Policy, Activity Logs)
 
 **Cybersecurity:** Identity and access management · Least privilege · Network segmentation · Security alert triage · Cloud threat detection · Incident investigation · Malware detection validation · Phishing analysis · MITRE ATT&CK concepts · Security documentation · NIST CSF 2.0 · GRC risk assessment · Control gap analysis · POA&M
 
